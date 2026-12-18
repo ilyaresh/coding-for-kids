@@ -257,3 +257,11 @@ CodeKidz is an AI-powered, interactive programming platform for kids aged 7-15. 
 Platforms and Price:
 
 - [Online](https://codekidz.ai) - Free trial for the first two units, then $10 per month.
+
+## [Code Quest by Airbotix](https://airbotix.ai/products/code-quest)
+
+A 3D browser game where kids program a hero through each level. Junior mode (ages 4+) uses arrow blocks with a read-aloud button, so no reading is needed. Classic mode (ages 10+) uses real typed Python, e.g. `hero.move_right()`. Each level has text hints and a "see answer" button. No sign-up, no ads, nothing to buy in the game.
+
+Platforms and Price:
+
+- [Online](https://airbotix.ai/products/code-quest) - Free
