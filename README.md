@@ -28,6 +28,14 @@ Platforms and Price:
 - [Online](https://scratch.mit.edu/projects/editor/) - Free
 - [Offline (Windows, Mac, Android tablets and ChromeOS)](https://scratch.mit.edu/download) - Free
 
+## [One Block Arcade](https://www.blackravenai.com/apps/circuit-quest/one-block-arcade/)
+
+Two players race to tap after a signal. Change the longest wait from four seconds to one and see who figures out the trick. A second activity turns three bits into a light show. Both include editable Scratch projects.
+
+Platforms and Price:
+
+- [Online](https://www.blackravenai.com/apps/circuit-quest/one-block-arcade/) - Free. No account or electronics kit required.
+
 ## [Algodoo](https://www.algodoo.com/)
 
 Algodoo gives you the opportunity to play with physics. Use simple drawing tools to design, construct and explore the world of physics. It is a physics sandbox rather than a structured coding course. Its optional Algobox community contains user-created scenes, so parents should guide browsing and sharing.
