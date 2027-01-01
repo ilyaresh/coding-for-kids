@@ -435,3 +435,11 @@ Platforms and Price:
 
 - [Android](https://play.google.com/store/apps/details?id=org.catrobat.catroid) - Free
 - [iPhone](https://apps.apple.com/us/app/pocket-code/id1117935892) - Free
+
+## [pyScratch](https://sivochka.com/pyScratch/en/)
+
+pyScratch is a browser editor that opens a Scratch 3.0 project as Python-like code and turns the code back into Scratch blocks. It suits children who are comfortable in Scratch and want to try typing. The language is simplified and is not full Python. No account is needed and project files stay on the device; the Share button stores the code in the link, so anyone with the link can read it.
+
+Platforms and Price:
+
+- [Online](https://sivochka.com/pyScratch/en/) - Free
